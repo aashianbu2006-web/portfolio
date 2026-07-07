@@ -1,0 +1,28 @@
+.tab{
+    justify-content:flex-star;
+    text-align:center;
+    background-color:rgba(210, 109, 46, 0.066);
+    
+    padding:0px;
+    margin:0x;
+    font-size:medium;
+    letter-spacing: 2px;
+}
+.left{
+    text-align: left;
+    font-size:14px;
+    font-weight:600;
+}
+.contact p{
+    font-size: 18px;
+    width:500px;
+    margin: 10px 0;
+    color: #333;
+}
+.phone{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+
